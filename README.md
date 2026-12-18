@@ -41,7 +41,6 @@ Projetos comerciais em produção (repositórios privados). Demos no ar:
 
 | Projeto | Descrição | Stack | Demo |
 | --- | --- | --- | --- |
-| [**SkyFashion**](https://skyfashion.pt/) | E-commerce de moda — catálogo, categorias, carrinho e painel admin para operação web 24/7 | Laravel · Livewire · MySQL | [Site](https://skyfashion.pt/) |
 | [**Nerdola Miner**](https://nerdolaminer.com.br/) | E-commerce de ASICs e acessórios de mineração, com checkout e calculadoras de rentabilidade | Laravel · Livewire · MySQL | [Site](https://nerdolaminer.com.br/) |
 | [**LGF Contabilidade**](https://lgfcontabilidade.com.br/) | Landing de conversão para escritório contábil, com SEO local e captura de leads PJ | HTML · CSS · JavaScript · Vite | [Site](https://lgfcontabilidade.com.br/) |
 | [**Transcende**](https://transcende.vercel.app/) | Web app para estúdio de yoga e terapias — serviços, presença digital e reservas | HTML · CSS · JavaScript | [Site](https://transcende.vercel.app/) |
